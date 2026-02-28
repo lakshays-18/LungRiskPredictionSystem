@@ -1,0 +1,39 @@
+# Core
+numpy
+pandas
+
+# MongoDB
+pymongo[srv] == 3.12
+python-dotenv
+
+# Machine Learning
+scikit-learn
+scipy
+xgboost
+catboost
+imbalanced-learn
+# Experiment Tracking
+mlflow
+
+# Visualization
+matplotlib
+seaborn
+
+# Web App
+streamlit
+
+# Model Saving
+joblib
+
+# Utilities
+tqdm
+
+# For API / future expansion
+fastapi
+uvicorn
+
+# Logging & config
+pyyaml
+
+
+# -e .
